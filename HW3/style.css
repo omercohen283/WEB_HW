@@ -1,0 +1,160 @@
+/* ===== כללי ===== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Trebuchet MS", Arial, sans-serif;
+    text-align: center;
+    color: #f4f1de;
+    background: linear-gradient(160deg, #0b2b1a, #1d5c34, #0f3d24);
+}
+
+/* ===== כותרת ===== */
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 30px 15px 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #ffd166;
+    text-shadow: 3px 3px 0 #06190f;
+}
+
+h2 {
+    color: #ffd166;
+}
+
+/* ===== כפתורים ===== */
+.btn {
+    padding: 10px 22px;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #0b2b1a;
+    background-color: #ffd166;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #ffe29a;
+}
+
+#message {
+    min-height: 3em;
+    margin: 20px 15px;
+    font-size: 1.25rem;
+}
+
+/* ===== כרטיסי החיות ===== */
+.animals {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;   /* גם שורה לא מלאה נשארת במרכז */
+    gap: 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.card {
+    width: calc((100% - 60px) / 4);   /* 4 בשורה, פחות 3 רווחים */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    font-family: inherit;
+    color: #0b2b1a;
+    background-color: #f4f1de;
+    border: 4px solid #8a5a2b;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* בתמונה של התרנגול הראש למעלה, לכן החיתוך מתחיל מלמעלה */
+#chicken img {
+    object-position: top;
+}
+
+.name {
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+kbd {
+    min-width: 32px;
+    padding: 3px 9px;
+    font-size: 1rem;
+    color: #fff;
+    background-color: #1d5c34;
+    border-radius: 6px;
+}
+
+/* חיה שמשמיעה קול עכשיו */
+.card.active {
+    border-color: #ffd166;
+    box-shadow: 0 0 25px 8px #ffd166;
+    animation: shake 0.4s ease-in-out 3;
+}
+
+@keyframes shake {
+    0%, 100% { transform: rotate(0deg) scale(1.05); }
+    25% { transform: rotate(-3deg) scale(1.05); }
+    75% { transform: rotate(3deg) scale(1.05); }
+}
+
+footer {
+    padding: 30px 10px;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #ffd166;
+    text-shadow: 2px 2px 0 #06190f;
+}
+
+/* ===== התאמה למסכים שונים ===== */
+@media (max-width: 900px) {
+    .card {
+        width: calc((100% - 40px) / 3);   /* 3 בשורה */
+    }
+}
+
+@media (max-width: 650px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .animals {
+        gap: 12px;
+        padding: 0 12px;
+    }
+
+    .card {
+        width: calc((100% - 12px) / 2);   /* 2 בשורה */
+    }
+
+    .card img {
+        height: 130px;
+    }
+}

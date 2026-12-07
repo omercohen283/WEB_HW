@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Omer Cohen Jungle</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- defer: the script runs only after the HTML has been parsed -->
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to the Jungle!</h1>
+        <p>Click an animal, or press its key on your keyboard, to hear it.</p>
+        <button type="button" id="musicBtn" class="btn">Music: On</button>
+    </header>
+
+    <main>
+        <!-- Message line: which animal is heard -->
+        <p id="message">Who will you wake up first?</p>
+
+        <!-- The animals -->
+        <section class="animals">
+            <button type="button" class="card" id="koala">
+                <img src="images/Koala.webp" alt="Koala">
+                <span class="name">Koala</span>
+                <kbd>K</kbd>
+            </button>
+
+            <button type="button" class="card" id="cheetah">
+                <img src="images/cheetah.webp" alt="Cheetah">
+                <span class="name">Cheetah</span>
+                <kbd>C</kbd>
+            </button>
+
+            <button type="button" class="card" id="chicken">
+                <img src="images/chicken.webp" alt="Chicken">
+                <span class="name">Chicken</span>
+                <kbd>H</kbd>
+            </button>
+
+            <button type="button" class="card" id="dog">
+                <img src="images/dog.jpg" alt="Dog">
+                <span class="name">Dog</span>
+                <kbd>D</kbd>
+            </button>
+
+            <button type="button" class="card" id="monkey">
+                <img src="images/monkey.jpeg" alt="Monkey">
+                <span class="name">Monkey</span>
+                <kbd>M</kbd>
+            </button>
+
+            <button type="button" class="card" id="pig">
+                <img src="images/pig.jpg" alt="Pig">
+                <span class="name">Pig</span>
+                <kbd>P</kbd>
+            </button>
+
+            <button type="button" class="card" id="sheep">
+                <img src="images/sheep.jpeg" alt="Sheep">
+                <span class="name">Sheep</span>
+                <kbd>S</kbd>
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        <p>Omer Cohen Jungle</p>
+    </footer>
+
+</body>
+</html>
