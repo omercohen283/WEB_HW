@@ -1,4 +1,3 @@
-/* ===== כללי ===== */
 * {
     box-sizing: border-box;
     margin: 0;
@@ -13,7 +12,6 @@ body {
     background: linear-gradient(160deg, #0b2b1a, #1d5c34, #0f3d24);
 }
 
-/* ===== כותרת ===== */
 header {
     display: flex;
     flex-direction: column;
@@ -32,7 +30,6 @@ h2 {
     color: #ffd166;
 }
 
-/* ===== כפתורים ===== */
 .btn {
     padding: 10px 22px;
     font-family: inherit;
@@ -55,7 +52,6 @@ h2 {
     font-size: 1.25rem;
 }
 
-/* ===== כרטיסי החיות ===== */
 .animals {
     display: flex;
     flex-wrap: wrap;
@@ -93,7 +89,6 @@ h2 {
     border-radius: 10px;
 }
 
-/* בתמונה של התרנגול הראש למעלה, לכן החיתוך מתחיל מלמעלה */
 #chicken img {
     object-position: top;
 }
@@ -112,7 +107,6 @@ kbd {
     border-radius: 6px;
 }
 
-/* חיה שמשמיעה קול עכשיו */
 .card.active {
     border-color: #ffd166;
     box-shadow: 0 0 25px 8px #ffd166;
