@@ -1,4 +1,4 @@
-/* אלמנט שלא למדנו בכיתה: setTimeout 
+/* שימוש ב-setTimeout
 
   setTimeout מריצה פונקציה אחרי זמן שקובעים (באלפיות שנייה).
   השתמשתי בה כדי לעצור קול של חיה אחרי 4 שניות, כי חלק מהקולות ארוכים מדי.
@@ -83,12 +83,17 @@ function playAnimal(index) {
     showMessage("<strong>" + animal.name + "</strong>: " + animal.fact);
 }
 
+/* אלמנט שלא למדנו בכיתה: findIndex
+   עוברת על המערך ומחזירה את המיקום של האיבר הראשון שמתאים לתנאי.
+   אם אין איבר כזה היא מחזירה 1-.
+   כאן היא מוצאת איזו חיה שייכת למקש שנלחץ. */
 function handleKey(event) {
-    startMusic();   
-    for (var i = 0; i < animals.length; i++) {
-        if (event.code === animals[i].keyCode) {
-            playAnimal(i);
-        }
+    startMusic();
+    var index = animals.findIndex(function (animal) {
+        return animal.keyCode === event.code;
+    });
+    if (index !== -1) {
+        playAnimal(index);
     }
 }
 
