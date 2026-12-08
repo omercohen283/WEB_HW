@@ -6,6 +6,7 @@
   כדי שלא יקטע את הקול החדש.
 */
 
+// בונה אובייקט לכל חיה, עם המקש והקול שלה
 function Animal(id, name, keyCode, soundFile, fact) {
     this.id = id;                      
     this.name = name;
@@ -33,16 +34,19 @@ var musicOn = true;
 const MAX_SOUND_TIME = 4000;  
 var soundTimer;            
 
+// כותבת הודעה בעמוד
 function showMessage(text) {
     document.getElementById("message").innerHTML = text;
 }
 
+// מפעילה את מוזיקת הרקע אם היא לא כבויה
 function startMusic() {
     if (musicOn) {
         backgroundMusic.play();
     }
 }
 
+// הכפתור שמדליק ומכבה את המוזיקה
 function toggleMusic() {
     if (musicOn && backgroundMusic.paused) {
         startMusic();
@@ -59,10 +63,12 @@ function toggleMusic() {
     }
 }
 
+// מורידה את ההדגשה מהכרטיס
 function resetCard(id) {
     document.getElementById(id).setAttribute("class", "card");
 }
 
+// עוצרת את כל הקולות כדי שלא יתנגנו ביחד
 function stopAllSounds() {
     for (var animal of animals) {
         animal.sound.pause();
@@ -71,6 +77,7 @@ function stopAllSounds() {
     }
 }
 
+// משמיעה את החיה, מדגישה את הכרטיס ומציגה עובדה עליה
 function playAnimal(index) {
     var animal = animals[index];
 
@@ -97,6 +104,7 @@ function handleKey(event) {
     }
 }
 
+// מחברת לכל כרטיס לחיצה, ומורידה את ההדגשה כשהקול נגמר
 function connectAnimal(index) {
     var animal = animals[index];
 
